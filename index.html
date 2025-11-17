@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cat Swipe App</title>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <h1>Choose your fav Paws 🐾</h1>
+
+  <div class="container">
+    <div id="card-container"></div>
+    <div class="buttons">
+      <button id="dislike">Dislike</button>
+      <button id="like">Like</button>
+    </div>
+    <p>You liked <span id="like-count">0</span> cats!</p>
+  </div>
+
+  <div id="summary" class="hidden">
+    <h2>You liked <span id="like-count-summary">0</span> cats!</h2>
+    <div id="liked-cats" class="liked-gallery"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
